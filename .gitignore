@@ -1,0 +1,40 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/
+data/processed/
+data/processed_v2/
+*.npy
+
+# Model checkpoints
+*.pt
+*.pth
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local configuration
+.env
+.env.*
+
+# Generated results
+results/
+
+# Keep final report figures and tables separately
+# when they are ready for publication.
+
+# Operating system
+.DS_Store
+Thumbs.db
